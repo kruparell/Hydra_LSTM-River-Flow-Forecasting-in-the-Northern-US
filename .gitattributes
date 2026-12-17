@@ -1,0 +1,2 @@
+# Classify Jupyter notebooks as documentation so GitHub Linguist reports Python as the primary language
+*.ipynb linguist-documentation
