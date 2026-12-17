@@ -1,0 +1,77 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite the accompanying paper below."
+type: software
+title: "Hydra-LSTM: River Flow Forecasting in the Western US"
+authors:
+  - family-names: Ruparell
+    given-names: Karan
+    orcid: "https://orcid.org/0009-0005-9269-2466"
+    affiliation: "Department of Meteorology, University of Reading & ECMWF"
+  - family-names: Marks
+    given-names: Robert J.
+    affiliation: "Department of Meteorology, University of Reading & ECMWF"
+  - family-names: Wood
+    given-names: Andy W.
+    affiliation: "National Center for Atmospheric Research (NCAR)"
+  - family-names: Hunt
+    given-names: Kieran M. R.
+    orcid: "https://orcid.org/0000-0003-1480-3755"
+    affiliation: "Department of Meteorology, University of Reading & NCAS"
+  - family-names: Cloke
+    given-names: Hannah L.
+    orcid: "https://orcid.org/0000-0002-1472-868X"
+    affiliation: "Department of Meteorology, University of Reading"
+  - family-names: Prudhomme
+    given-names: Christel
+    orcid: "https://orcid.org/0000-0003-1722-2497"
+    affiliation: "European Centre for Medium-Range Weather Forecasts (ECMWF)"
+  - family-names: Pappenberger
+    given-names: Florian
+    orcid: "https://orcid.org/0000-0003-1766-2898"
+    affiliation: "European Centre for Medium-Range Weather Forecasts (ECMWF)"
+  - family-names: Chantry
+    given-names: Matthew
+    orcid: "https://orcid.org/0000-0002-1132-0961"
+    affiliation: "European Centre for Medium-Range Weather Forecasts (ECMWF)"
+repository-code: "https://github.com/kruparell/Hydra_LSTM-River-Flow-Forecasting-in-the-Northern-US"
+url: "https://kruparell.github.io/"
+license: MIT
+keywords:
+  - hydrology
+  - streamflow-forecasting
+  - machine-learning
+  - deep-learning
+  - lstm
+  - flood-forecasting
+preferred-citation:
+  type: article
+  title: "Hydra-LSTM: A Semi-Shared Machine Learning Architecture for Prediction across Watersheds"
+  authors:
+    - family-names: Ruparell
+      given-names: Karan
+      orcid: "https://orcid.org/0009-0005-9269-2466"
+    - family-names: Marks
+      given-names: Robert J.
+    - family-names: Wood
+      given-names: Andy W.
+    - family-names: Hunt
+      given-names: Kieran M. R.
+      orcid: "https://orcid.org/0000-0003-1480-3755"
+    - family-names: Cloke
+      given-names: Hannah L.
+      orcid: "https://orcid.org/0000-0002-1472-868X"
+    - family-names: Prudhomme
+      given-names: Christel
+      orcid: "https://orcid.org/0000-0003-1722-2497"
+    - family-names: Pappenberger
+      given-names: Florian
+      orcid: "https://orcid.org/0000-0003-1766-2898"
+    - family-names: Chantry
+      given-names: Matthew
+      orcid: "https://orcid.org/0000-0002-1132-0961"
+  journal: "Artificial Intelligence for the Earth Systems"
+  volume: 4
+  issue: 3
+  year: 2025
+  doi: "10.1175/AIES-D-24-0103.1"
+  url: "https://doi.org/10.1175/AIES-D-24-0103.1"
