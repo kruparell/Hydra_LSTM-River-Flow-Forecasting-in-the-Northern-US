@@ -30,8 +30,8 @@ This architecture allows the model to:
 ## Installation
 
 ```bash
-git clone https://github.com/KarRups/Hydra_Code.git
-cd Hydra_Code
+git clone https://github.com/kruparell/Hydra_LSTM-River-Flow-Forecasting-in-the-Northern-US.git
+cd Hydra_LSTM-River-Flow-Forecasting-in-the-Northern-US
 pip install -r requirements.txt
 ```
 
@@ -184,17 +184,23 @@ See `Tuning/` directory for optimization scripts using Optuna or grid search.
 
 ## Citation
 
-If you use this code in your research, please cite:
+If you use this code in your research, please cite the accompanying paper (or use the **Cite this repository** button on GitHub):
 
-```
-Hydra-LSTM: A semi-shared Machine Learning architecture for prediction across Watersheds
-Artificial Intelligence for the Earth Systems
-DOI: 10.1175/AIES-D-24-0103.1
+```bibtex
+@article{ruparell2025hydra,
+  title   = {Hydra-LSTM: A Semi-Shared Machine Learning Architecture for Prediction across Watersheds},
+  author  = {Ruparell, Karan and Marks, Robert J. and Wood, Andy W. and Hunt, Kieran M. R. and Cloke, Hannah L. and Prudhomme, Christel and Pappenberger, Florian and Chantry, Matthew},
+  journal = {Artificial Intelligence for the Earth Systems},
+  volume  = {4},
+  number  = {3},
+  year    = {2025},
+  doi     = {10.1175/AIES-D-24-0103.1}
+}
 ```
 
 ## Contributing
 
-This code is provided for research reproducibility. For questions or issues, please open a GitHub issue or contact [your email].
+This code is provided for research reproducibility. For questions or issues, please open a GitHub issue or contact `k.ruparell2@pgr.reading.ac.uk`.
 
 ## License
 
@@ -204,10 +210,11 @@ MIT License - see LICENSE file for details
 
 - CARAVAN dataset: Kratzert et al. (2023)
 - ERA5 reanalysis: Copernicus Climate Change Service
-- Computational resources: [Your institution/facility]
+- Supported by the AFESP programme (University of Reading & ECMWF) and a research visit at NCAR
 
 ## Authors
 
+Karan Ruparell, Robert J. Marks, Andy W. Wood, Kieran M. R. Hunt, Hannah L. Cloke, Christel Prudhomme, Florian Pappenberger, and Matthew Chantry.
 
 ---
 
